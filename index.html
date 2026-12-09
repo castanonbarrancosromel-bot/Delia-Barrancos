@@ -4,19 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#EEF4FA" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0C1A2E" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#050C18">
   <title>Acto de egreso — Delia Barrancos Flores</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #EEF4FA;
-      --bg-glow-a: rgba(47, 127, 193, 0.20);
-      --bg-glow-b: rgba(197, 211, 227, 0.65);
-      --bg-glow-c: rgba(255, 255, 255, 0.92);
+      --bg: #040913;
+      --bg-black: #02050B;
+      --bg-navy: #081830;
+      --bg-royal: rgba(29, 95, 168, 0.34);
+      --bg-electric: rgba(47, 127, 193, 0.24);
       --card: #FFFFFF;
+      --card-floral-ink: #2F7FC1;
+      --card-floral-soft: #C5D3E3;
       --hero-bg: linear-gradient(180deg, rgba(47, 127, 193, 0.14) 0%, rgba(238, 244, 250, 0.55) 68%, rgba(255, 255, 255, 0) 100%);
       --hero-dome: rgba(255, 255, 255, 0.72);
       --text: #12305A;
@@ -33,24 +35,30 @@
       --badge-bg: #FFFFFF;
       --badge-border: rgba(47, 127, 193, 0.34);
       --shadow:
-        0 32px 72px rgba(18, 48, 90, 0.13),
-        0 10px 26px rgba(18, 48, 90, 0.06),
+        0 34px 86px rgba(0, 0, 0, 0.65),
+        0 14px 36px rgba(13, 56, 114, 0.38),
+        0 0 0 1px rgba(86, 160, 220, 0.18),
         inset 0 1px 0 rgba(255, 255, 255, 0.95);
       --btn-primary-shadow:
         0 10px 24px rgba(47, 127, 193, 0.30),
         inset 0 1px 0 rgba(255, 255, 255, 0.28);
       --outline-hover-bg: rgba(47, 127, 193, 0.09);
       --focus-ring: #2F7FC1;
-      --toggle-bg: rgba(255, 255, 255, 0.88);
+      --toggle-bg: rgba(10, 24, 46, 0.78);
+      --toggle-text: #EAF2FB;
+      --toggle-border: rgba(86, 160, 220, 0.38);
     }
 
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
-        --bg: #0C1A2E;
-        --bg-glow-a: rgba(47, 127, 193, 0.28);
-        --bg-glow-b: rgba(18, 48, 90, 0.45);
-        --bg-glow-c: rgba(12, 26, 46, 0.25);
+        --bg: #030710;
+        --bg-black: #010308;
+        --bg-navy: #07152B;
+        --bg-royal: rgba(34, 102, 178, 0.36);
+        --bg-electric: rgba(86, 160, 220, 0.22);
         --card: #12253F;
+        --card-floral-ink: #56A0DC;
+        --card-floral-soft: #2B486C;
         --hero-bg: linear-gradient(180deg, rgba(47, 127, 193, 0.22) 0%, rgba(18, 37, 63, 0.35) 68%, rgba(18, 37, 63, 0) 100%);
         --hero-dome: rgba(12, 26, 46, 0.45);
         --text: #EAF2FB;
@@ -67,8 +75,8 @@
         --badge-bg: rgba(12, 26, 46, 0.72);
         --badge-border: rgba(86, 160, 220, 0.36);
         --shadow:
-          0 34px 78px rgba(2, 7, 16, 0.65),
-          0 10px 26px rgba(2, 7, 16, 0.38),
+          0 36px 90px rgba(0, 0, 0, 0.78),
+          0 14px 36px rgba(18, 69, 138, 0.30),
           inset 0 1px 0 rgba(234, 242, 251, 0.08);
         --btn-primary-shadow:
           0 10px 26px rgba(47, 127, 193, 0.34),
@@ -76,15 +84,20 @@
         --outline-hover-bg: rgba(86, 160, 220, 0.15);
         --focus-ring: #7AB8EB;
         --toggle-bg: rgba(18, 37, 63, 0.88);
+        --toggle-text: #EAF2FB;
+        --toggle-border: #2B486C;
       }
     }
 
     :root[data-theme="dark"] {
-      --bg: #0C1A2E;
-      --bg-glow-a: rgba(47, 127, 193, 0.28);
-      --bg-glow-b: rgba(18, 48, 90, 0.45);
-      --bg-glow-c: rgba(12, 26, 46, 0.25);
+      --bg: #030710;
+      --bg-black: #010308;
+      --bg-navy: #07152B;
+      --bg-royal: rgba(34, 102, 178, 0.36);
+      --bg-electric: rgba(86, 160, 220, 0.22);
       --card: #12253F;
+      --card-floral-ink: #56A0DC;
+      --card-floral-soft: #2B486C;
       --hero-bg: linear-gradient(180deg, rgba(47, 127, 193, 0.22) 0%, rgba(18, 37, 63, 0.35) 68%, rgba(18, 37, 63, 0) 100%);
       --hero-dome: rgba(12, 26, 46, 0.45);
       --text: #EAF2FB;
@@ -101,8 +114,8 @@
       --badge-bg: rgba(12, 26, 46, 0.72);
       --badge-border: rgba(86, 160, 220, 0.36);
       --shadow:
-        0 34px 78px rgba(2, 7, 16, 0.65),
-        0 10px 26px rgba(2, 7, 16, 0.38),
+        0 36px 90px rgba(0, 0, 0, 0.78),
+        0 14px 36px rgba(18, 69, 138, 0.30),
         inset 0 1px 0 rgba(234, 242, 251, 0.08);
       --btn-primary-shadow:
         0 10px 26px rgba(47, 127, 193, 0.34),
@@ -110,6 +123,8 @@
       --outline-hover-bg: rgba(86, 160, 220, 0.15);
       --focus-ring: #7AB8EB;
       --toggle-bg: rgba(18, 37, 63, 0.88);
+      --toggle-text: #EAF2FB;
+      --toggle-border: #2B486C;
     }
 
     *,
@@ -123,13 +138,15 @@
     }
 
     body {
+      position: relative;
       margin: 0;
       min-height: 100dvh;
       background-color: var(--bg);
       background-image:
-        radial-gradient(580px 380px at 50% 0%, var(--bg-glow-a), transparent 70%),
-        radial-gradient(520px 520px at 10% 35%, var(--bg-glow-b), transparent 74%),
-        radial-gradient(560px 500px at 90% 85%, var(--bg-glow-c), transparent 76%);
+        radial-gradient(640px 460px at 50% 8%, var(--bg-royal), transparent 72%),
+        radial-gradient(540px 540px at 12% 78%, var(--bg-electric), transparent 74%),
+        radial-gradient(540px 540px at 88% 82%, var(--bg-electric), transparent 74%),
+        linear-gradient(160deg, var(--bg-black) 0%, var(--bg-navy) 48%, var(--bg-black) 100%);
       color: var(--text);
       font-family: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.55;
@@ -145,6 +162,72 @@
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
+    /* Capa de fondo floral y ornamental azul y negro (no bloquea lectura ni clics) */
+    .bg-scene {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .bg-scene::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(480px 380px at 50% 45%, rgba(47, 127, 193, 0.20), transparent 72%),
+        radial-gradient(circle at 50% 50%, transparent 45%, rgba(0, 0, 0, 0.56) 100%);
+    }
+
+    .bg-floral {
+      position: absolute;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .bg-floral-top-left {
+      top: -28px;
+      left: -34px;
+      width: clamp(230px, 46vw, 390px);
+      height: auto;
+      opacity: 0.92;
+    }
+
+    .bg-floral-top-right {
+      top: -28px;
+      right: -34px;
+      width: clamp(230px, 46vw, 390px);
+      height: auto;
+      transform: scaleX(-1);
+      opacity: 0.92;
+    }
+
+    .bg-floral-bottom-left {
+      bottom: -30px;
+      left: -36px;
+      width: clamp(250px, 52vw, 430px);
+      height: auto;
+      opacity: 0.96;
+    }
+
+    .bg-floral-bottom-right {
+      bottom: -30px;
+      right: -36px;
+      width: clamp(250px, 52vw, 430px);
+      height: auto;
+      transform: scaleX(-1);
+      opacity: 0.96;
+    }
+
+    .bg-stardust {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.65;
+    }
+
     .theme-toggle {
       position: fixed;
       top: max(14px, env(safe-area-inset-top));
@@ -153,9 +236,9 @@
       width: 40px;
       height: 40px;
       border-radius: 9999px;
-      border: 1px solid var(--line);
+      border: 1px solid var(--toggle-border);
       background-color: var(--toggle-bg);
-      color: var(--text);
+      color: var(--toggle-text);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       display: inline-flex;
@@ -163,7 +246,7 @@
       justify-content: center;
       cursor: pointer;
       padding: 0;
-      box-shadow: 0 6px 18px rgba(18, 48, 90, 0.12);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
       transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
     }
 
@@ -190,6 +273,7 @@
     /* Tarjeta principal: forma de arco en la base, ancho máximo 460 px */
     .card {
       position: relative;
+      z-index: 2;
       width: 100%;
       max-width: 460px;
       background-color: var(--card);
@@ -200,6 +284,59 @@
       text-align: center;
       animation: cardEnter 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
       transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    /* Motivos florales muy sutiles en los bordes de la tarjeta, despejando el centro del texto */
+    .card-floral-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.65) 68%, #000 100%);
+      mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.65) 68%, #000 100%);
+    }
+
+    .card-floral-corner {
+      position: absolute;
+      width: 155px;
+      height: auto;
+      color: var(--card-floral-ink);
+      opacity: 0.13;
+    }
+
+    .card-floral-tl {
+      top: -10px;
+      left: -12px;
+    }
+
+    .card-floral-tr {
+      top: -10px;
+      right: -12px;
+      transform: scaleX(-1);
+    }
+
+    .card-floral-bl {
+      bottom: 24px;
+      left: -16px;
+      width: 165px;
+      opacity: 0.14;
+    }
+
+    .card-floral-br {
+      bottom: 24px;
+      right: -16px;
+      width: 165px;
+      transform: scaleX(-1);
+      opacity: 0.14;
+    }
+
+    .card > header,
+    .card > .section-divider,
+    .card > .details-section,
+    .card > .actions-dock {
+      position: relative;
+      z-index: 2;
     }
 
     /* Doble filete arquitectónico interior */
@@ -649,6 +786,180 @@
   </style>
 </head>
 <body>
+  <div class="bg-scene" aria-hidden="true">
+    <svg class="bg-stardust" viewBox="0 0 1200 1200" preserveAspectRatio="xMidYMid slice" fill="none">
+      <circle cx="140" cy="180" r="2" fill="#8CC5F5" opacity="0.55"/>
+      <circle cx="290" cy="110" r="1.5" fill="#56A0DC" opacity="0.5"/>
+      <circle cx="940" cy="160" r="2.2" fill="#8CC5F5" opacity="0.5"/>
+      <circle cx="1060" cy="310" r="1.6" fill="#56A0DC" opacity="0.45"/>
+      <circle cx="180" cy="640" r="1.8" fill="#8CC5F5" opacity="0.45"/>
+      <circle cx="1030" cy="690" r="2" fill="#56A0DC" opacity="0.5"/>
+      <circle cx="240" cy="960" r="2.2" fill="#8CC5F5" opacity="0.55"/>
+      <circle cx="960" cy="980" r="1.8" fill="#8CC5F5" opacity="0.55"/>
+      <path d="M210 380L213 389L222 392L213 395L210 404L207 395L198 392L207 389Z" fill="#7AB8EB" opacity="0.55"/>
+      <path d="M990 420L993 429L1002 432L993 435L990 444L987 435L978 432L987 429Z" fill="#7AB8EB" opacity="0.55"/>
+      <path d="M165 820L167.5 827.5L175 830L167.5 832.5L165 840L162.5 832.5L155 830L162.5 827.5Z" fill="#56A0DC" opacity="0.5"/>
+      <path d="M1045 830L1047.5 837.5L1055 840L1047.5 842.5L1045 850L1042.5 842.5L1035 840L1042.5 837.5Z" fill="#56A0DC" opacity="0.5"/>
+    </svg>
+
+    <svg class="bg-floral bg-floral-top-left" viewBox="0 0 360 360" fill="none">
+      <defs>
+        <radialGradient id="petalBlueA" cx="35%" cy="30%" r="75%">
+          <stop offset="0%" stop-color="#87C3F4" stop-opacity="0.92"/>
+          <stop offset="48%" stop-color="#2F7FC1" stop-opacity="0.86"/>
+          <stop offset="100%" stop-color="#091D3C" stop-opacity="0.95"/>
+        </radialGradient>
+        <radialGradient id="petalBlueB" cx="40%" cy="35%" r="75%">
+          <stop offset="0%" stop-color="#5AA5E2" stop-opacity="0.85"/>
+          <stop offset="58%" stop-color="#194B85" stop-opacity="0.90"/>
+          <stop offset="100%" stop-color="#050E1E" stop-opacity="0.96"/>
+        </radialGradient>
+        <linearGradient id="leafBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#4B95D4" stop-opacity="0.65"/>
+          <stop offset="100%" stop-color="#07152B" stop-opacity="0.92"/>
+        </linearGradient>
+      </defs>
+      <path d="M24 300C42 220 88 158 174 102C214 76 266 56 322 48" stroke="#56A0DC" stroke-opacity="0.45" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M64 236C52 178 72 122 118 76" stroke="#4F97D6" stroke-opacity="0.38" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M128 134C102 152 80 184 82 214C112 204 134 172 128 134Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.32" stroke-width="1"/>
+      <path d="M192 92C198 62 232 36 266 36C252 68 224 92 192 92Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.32" stroke-width="1"/>
+      <path d="M52 248C26 232 14 198 24 170C48 188 60 218 52 248Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.30" stroke-width="1"/>
+      <path d="M142 150C172 154 202 178 206 208C176 204 148 182 142 150Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.28" stroke-width="1"/>
+      <!-- Flor principal -->
+      <g transform="translate(92 92)">
+        <ellipse cx="0" cy="-42" rx="22" ry="38" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(60)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(120)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(180)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(240)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(300)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(30)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(90)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(150)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(210)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(270)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(330)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <circle cx="0" cy="0" r="14" fill="#061326" stroke="#8CC5F5" stroke-width="1.2" stroke-opacity="0.65"/>
+        <circle cx="0" cy="0" r="6" fill="#9AD0FA" opacity="0.85"/>
+      </g>
+      <!-- Flor secundaria -->
+      <g transform="translate(210 56) scale(0.64)">
+        <ellipse cx="0" cy="-34" rx="18" ry="30" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(72)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(144)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(216)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(288)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="10" fill="#07152B" stroke="#9AD0FA" stroke-width="1.2"/>
+      </g>
+      <!-- Capullo lateral -->
+      <g transform="translate(50 202) scale(0.55) rotate(-18)">
+        <ellipse cx="0" cy="-30" rx="17" ry="28" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-30" rx="17" ry="28" transform="rotate(72)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-30" rx="17" ry="28" transform="rotate(144)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-30" rx="17" ry="28" transform="rotate(216)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-30" rx="17" ry="28" transform="rotate(288)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="9" fill="#07152B" stroke="#9AD0FA" stroke-width="1.2"/>
+      </g>
+    </svg>
+
+    <svg class="bg-floral bg-floral-top-right" viewBox="0 0 360 360" fill="none">
+      <path d="M24 300C42 220 88 158 174 102C214 76 266 56 322 48" stroke="#56A0DC" stroke-opacity="0.45" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M64 236C52 178 72 122 118 76" stroke="#4F97D6" stroke-opacity="0.38" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M128 134C102 152 80 184 82 214C112 204 134 172 128 134Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.32" stroke-width="1"/>
+      <path d="M192 92C198 62 232 36 266 36C252 68 224 92 192 92Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.32" stroke-width="1"/>
+      <path d="M52 248C26 232 14 198 24 170C48 188 60 218 52 248Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.30" stroke-width="1"/>
+      <g transform="translate(92 92)">
+        <ellipse cx="0" cy="-42" rx="22" ry="38" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(60)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(120)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(180)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(240)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-42" rx="22" ry="38" transform="rotate(300)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.35" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(30)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(90)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(150)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(210)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(270)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-26" rx="16" ry="26" transform="rotate(330)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.45" stroke-width="0.8"/>
+        <circle cx="0" cy="0" r="14" fill="#061326" stroke="#8CC5F5" stroke-width="1.2" stroke-opacity="0.65"/>
+        <circle cx="0" cy="0" r="6" fill="#9AD0FA" opacity="0.85"/>
+      </g>
+      <g transform="translate(210 56) scale(0.64)">
+        <ellipse cx="0" cy="-34" rx="18" ry="30" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(72)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(144)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(216)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(288)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.4" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="10" fill="#07152B" stroke="#9AD0FA" stroke-width="1.2"/>
+      </g>
+    </svg>
+
+    <svg class="bg-floral bg-floral-bottom-left" viewBox="0 0 380 380" fill="none">
+      <path d="M26 72C48 156 102 230 190 290C234 320 286 336 346 342" stroke="#56A0DC" stroke-opacity="0.45" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M72 152C62 214 82 268 134 316" stroke="#4F97D6" stroke-opacity="0.40" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M116 218C90 198 68 164 72 134C104 146 126 180 116 218Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.34" stroke-width="1"/>
+      <path d="M188 286C198 318 234 344 270 342C252 310 222 284 188 286Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.34" stroke-width="1"/>
+      <path d="M52 132C24 148 14 182 24 210C48 192 60 162 52 132Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.30" stroke-width="1"/>
+      <path d="M148 240C178 232 206 208 210 176C180 184 154 208 148 240Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.28" stroke-width="1"/>
+      <g transform="translate(96 276)">
+        <ellipse cx="0" cy="-44" rx="23" ry="40" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(60)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(120)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(180)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(240)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(300)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(30)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(90)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(150)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(210)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(270)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(330)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <circle cx="0" cy="0" r="14" fill="#061326" stroke="#8CC5F5" stroke-width="1.2" stroke-opacity="0.7"/>
+        <circle cx="0" cy="0" r="6" fill="#9AD0FA" opacity="0.88"/>
+      </g>
+      <g transform="translate(216 320) scale(0.68)">
+        <ellipse cx="0" cy="-34" rx="18" ry="30" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(72)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(144)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(216)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(288)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="10" fill="#07152B" stroke="#9AD0FA" stroke-width="1.2"/>
+      </g>
+    </svg>
+
+    <svg class="bg-floral bg-floral-bottom-right" viewBox="0 0 380 380" fill="none">
+      <path d="M26 72C48 156 102 230 190 290C234 320 286 336 346 342" stroke="#56A0DC" stroke-opacity="0.45" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M72 152C62 214 82 268 134 316" stroke="#4F97D6" stroke-opacity="0.40" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M116 218C90 198 68 164 72 134C104 146 126 180 116 218Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.34" stroke-width="1"/>
+      <path d="M188 286C198 318 234 344 270 342C252 310 222 284 188 286Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.34" stroke-width="1"/>
+      <path d="M52 132C24 148 14 182 24 210C48 192 60 162 52 132Z" fill="url(#leafBlue)" stroke="#7AB8EB" stroke-opacity="0.30" stroke-width="1"/>
+      <g transform="translate(96 276)">
+        <ellipse cx="0" cy="-44" rx="23" ry="40" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(60)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(120)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(180)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(240)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-44" rx="23" ry="40" transform="rotate(300)" fill="url(#petalBlueB)" stroke="#9AD0FA" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(30)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(90)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(150)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(210)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(270)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <ellipse cx="0" cy="-27" rx="16" ry="27" transform="rotate(330)" fill="url(#petalBlueA)" stroke="#CBE8FF" stroke-opacity="0.46" stroke-width="0.8"/>
+        <circle cx="0" cy="0" r="14" fill="#061326" stroke="#8CC5F5" stroke-width="1.2" stroke-opacity="0.7"/>
+        <circle cx="0" cy="0" r="6" fill="#9AD0FA" opacity="0.88"/>
+      </g>
+      <g transform="translate(216 320) scale(0.68)">
+        <ellipse cx="0" cy="-34" rx="18" ry="30" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(72)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(144)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(216)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <ellipse cx="0" cy="-34" rx="18" ry="30" transform="rotate(288)" fill="url(#petalBlueA)" stroke="#BCE2FF" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="10" fill="#07152B" stroke="#9AD0FA" stroke-width="1.2"/>
+      </g>
+    </svg>
+  </div>
+
   <button
     type="button"
     class="theme-toggle"
@@ -660,6 +971,60 @@
   </button>
 
   <main class="card">
+    <div class="card-floral-bg" aria-hidden="true">
+      <svg class="card-floral-corner card-floral-tl" viewBox="0 0 180 180" fill="none">
+        <path d="M12 150C26 98 62 56 132 22" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M46 98C36 74 44 46 68 28" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        <path d="M74 62C58 72 48 92 52 108C68 100 78 82 74 62Z" stroke="currentColor" stroke-width="1"/>
+        <path d="M108 36C114 18 134 8 152 12C142 30 124 40 108 36Z" stroke="currentColor" stroke-width="1"/>
+        <g transform="translate(46 46)">
+          <ellipse cx="0" cy="-22" rx="10" ry="18" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(72)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(144)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(216)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(288)" stroke="currentColor" stroke-width="1"/>
+          <circle cx="0" cy="0" r="6" stroke="currentColor" stroke-width="1"/>
+        </g>
+      </svg>
+      <svg class="card-floral-corner card-floral-tr" viewBox="0 0 180 180" fill="none">
+        <path d="M12 150C26 98 62 56 132 22" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M46 98C36 74 44 46 68 28" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+        <path d="M74 62C58 72 48 92 52 108C68 100 78 82 74 62Z" stroke="currentColor" stroke-width="1"/>
+        <path d="M108 36C114 18 134 8 152 12C142 30 124 40 108 36Z" stroke="currentColor" stroke-width="1"/>
+        <g transform="translate(46 46)">
+          <ellipse cx="0" cy="-22" rx="10" ry="18" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(72)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(144)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(216)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-22" rx="10" ry="18" transform="rotate(288)" stroke="currentColor" stroke-width="1"/>
+          <circle cx="0" cy="0" r="6" stroke="currentColor" stroke-width="1"/>
+        </g>
+      </svg>
+      <svg class="card-floral-corner card-floral-bl" viewBox="0 0 180 180" fill="none">
+        <path d="M14 26C28 84 68 128 138 156" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M68 104C52 94 42 74 46 58C62 66 72 84 68 104Z" stroke="currentColor" stroke-width="1"/>
+        <g transform="translate(52 124)">
+          <ellipse cx="0" cy="-20" rx="9" ry="17" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(72)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(144)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(216)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(288)" stroke="currentColor" stroke-width="1"/>
+          <circle cx="0" cy="0" r="5.5" stroke="currentColor" stroke-width="1"/>
+        </g>
+      </svg>
+      <svg class="card-floral-corner card-floral-br" viewBox="0 0 180 180" fill="none">
+        <path d="M14 26C28 84 68 128 138 156" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M68 104C52 94 42 74 46 58C62 66 72 84 68 104Z" stroke="currentColor" stroke-width="1"/>
+        <g transform="translate(52 124)">
+          <ellipse cx="0" cy="-20" rx="9" ry="17" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(72)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(144)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(216)" stroke="currentColor" stroke-width="1"/>
+          <ellipse cx="0" cy="-20" rx="9" ry="17" transform="rotate(288)" stroke="currentColor" stroke-width="1"/>
+          <circle cx="0" cy="0" r="5.5" stroke="currentColor" stroke-width="1"/>
+        </g>
+      </svg>
+    </div>
     <header>
       <div class="hero-band">
         <svg class="hero-rays" viewBox="0 0 340 190" fill="none" aria-hidden="true">
